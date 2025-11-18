@@ -22,7 +22,7 @@
     "watch": "yarn build:ts --watch"
   },
   "devDependencies": {
-    "@types/lodash": "^4.14.146",
+    "@types/lodash": "^4.17.20",
     "jest": "24.0.0",
     "rimraf": "^2.6.3",
     "ts-jest": "^24.1.0"
@@ -32,6 +32,6 @@
     "@bfcomposer/bf-lu": "^1.1.8",
     "botbuilder-lg": "^4.8.0-preview.97252",
     "botframework-expressions": "4.7.0-preview.93464",
-    "lodash": "^4.17.15"
+    "lodash": "^4.17.21"
   }
 }

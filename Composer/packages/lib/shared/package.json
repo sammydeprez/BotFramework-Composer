@@ -48,6 +48,6 @@
   },
   "dependencies": {
     "json-schema": "^0.2.5",
-    "nanoid": "^2.1.6"
+    "nanoid": "^3.3.8"
   }
 }
